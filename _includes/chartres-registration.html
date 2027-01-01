@@ -1,0 +1,20 @@
+<div id="chartres-registration" class="mt-6 text-center text-white leading-snug">
+  <div data-pending>
+    Ilmoittautuminen avautuu <time datetime="2027-01-03T16:00:00+02:00" class="whitespace-nowrap">su 3.1.2027 klo 16</time> Suomen aikaa
+    <div role="timer" class="mt-2 font-system text-xl font-bold tabular-nums tracking-wide"></div>
+  </div>
+  <div data-open hidden>
+    Ilmoittaudu Suomen ryhmään viimeistään <strong>20.3.2027</strong>
+  </div>
+  <div data-closed hidden>Ilmoittautuminen Suomen ryhmään on päättynyt.</div>
+  <div class="mt-4 flex flex-wrap items-center justify-center gap-3">
+    {% if include.home %}
+    <a href="/chartres/" class="rounded-lg bg-brand px-6 py-3 text-lg font-bold text-white shadow hover:bg-blue-800">Lue lisää</a>
+    {% endif %}
+    <template>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc_t4MliGIaZ3zj0FU8CYXm_H8BD8I8ABSN-ykMPZd7GedLZA/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-white px-6 py-3 text-lg font-bold text-brand shadow hover:bg-gray-100">Ilmoittaudu mukaan</a>
+    </template>
+  </div>
+  <noscript>Ilmoittautumislinkin näyttäminen edellyttää JavaScriptiä.</noscript>
+</div>
+<script defer src="/assets/js/chartres-registration.js"></script>
